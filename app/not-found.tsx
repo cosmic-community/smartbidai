@@ -8,7 +8,7 @@ export default function NotFound() {
         <FileQuestion className="w-16 h-16 text-muted-foreground mx-auto mb-4 opacity-50" />
         <h2 className="text-2xl font-bold mb-2">Page Not Found</h2>
         <p className="text-muted-foreground mb-6">
-          The page you're looking for doesn't exist or has been moved.
+          The page you&apos;re looking for doesn&apos;t exist or has been moved.
         </p>
         <Link
           href="/"
